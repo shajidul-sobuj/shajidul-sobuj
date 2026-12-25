@@ -76,7 +76,8 @@ function header(theme) {
 
   // Portrait. Shades run dark to bright in both themes, so it reads as a face on either background.
   const [empty, ...ramp] = theme.squares;
-  const tones = theme.dark ? ramp : [...ramp].reverse();
+  // On dark, the darkest shade sits just above the empty squares, so hair stays dark instead of turning red.
+  const tones = theme.dark ? [mix(empty, ramp[0], 0.6), ...ramp] : [...ramp].reverse();
   const shades = Array.from({ length: 7 }, (_, i) => {
     const p = (i / 6) * (tones.length - 1);
     const j = Math.min(Math.floor(p), tones.length - 2);

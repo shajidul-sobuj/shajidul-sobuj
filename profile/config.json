@@ -5,7 +5,8 @@
   "location": "Dhaka, Bangladesh",
   "avatar": {
     "file": "avatar.jpg",
-    "crop": { "x": 0.232, "y": 0.075, "size": 0.535 },
+    "crop": { "x": 0.16, "y": 0, "size": 0.68 },
+    "holes": [{ "x": 0.24, "y": 0.2 }],
     "backgroundTolerance": 26
   },
   "about": [

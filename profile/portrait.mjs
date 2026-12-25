@@ -6,7 +6,7 @@ export const GRID = 40;
 const CELL = 15;
 const SIZE = GRID * CELL;
 
-export async function portrait({ file, crop, backgroundTolerance }) {
+export async function portrait({ file, crop, holes = [], backgroundTolerance }) {
   const path = fileURLToPath(new URL(file, import.meta.url));
   const upright = await sharp(path).rotate().toBuffer({ resolveWithObject: true });
   const { width, height } = upright.info;
@@ -45,6 +45,12 @@ export async function portrait({ file, crop, backgroundTolerance }) {
     }
   };
   for (let i = 0; i < SIZE; i++) [i, i * SIZE, i * SIZE + SIZE - 1].forEach(visit);
+  // Background showing through a gap, such as a loop of hair: points in the photo, as fractions like the crop.
+  for (const hole of holes) {
+    const x = Math.floor(((hole.x * width - crop.x * width) / side) * SIZE);
+    const y = Math.floor(((hole.y * height - crop.y * height) / side) * SIZE);
+    if (x >= 0 && y >= 0 && x < SIZE && y < SIZE) visit(y * SIZE + x);
+  }
   while (queue.length) {
     const i = queue.pop();
     const x = i % SIZE;
@@ -77,5 +83,25 @@ export async function portrait({ file, crop, backgroundTolerance }) {
   if (!sorted.length) throw new Error(`No subject found in ${file}: lower avatar.backgroundTolerance in config.json.`);
   const low = sorted[Math.floor(sorted.length * 0.02)];
   const high = sorted[Math.floor(sorted.length * 0.98)];
-  return cells.map((v) => (v === null ? null : Math.min(1, Math.max(0, (v - low) / (high - low || 1)))));
+  const levels = cells.map((v) => (v === null ? null : Math.min(1, Math.max(0, (v - low) / (high - low || 1)))));
+
+  // Blend each square with its surroundings, so flat areas get soft shading instead of one solid colour.
+  const reach = 4;
+  return levels.map((v, cell) => {
+    if (v === null) return null;
+    let sum = 0;
+    let weight = 0;
+    for (let dy = -reach; dy <= reach; dy++) {
+      for (let dx = -reach; dx <= reach; dx++) {
+        const x = (cell % GRID) + dx;
+        const y = Math.floor(cell / GRID) + dy;
+        const near = x < 0 || y < 0 || x >= GRID || y >= GRID ? null : levels[y * GRID + x];
+        if (near === null) continue;
+        const w = Math.exp(-(dx * dx + dy * dy) / 10);
+        sum += near * w;
+        weight += w;
+      }
+    }
+    return 0.5 * v + 0.5 * (sum / weight);
+  });
 }
