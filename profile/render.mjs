@@ -197,23 +197,26 @@ function about(theme) {
 }
 
 function stack(theme) {
-  const tools = config.stack.slice(0, 16);
-  const tile = 132;
-  const pitch = 144;
+  const tools = config.stack;
   const rows = Math.ceil(tools.length / 8);
+  const columns = Math.ceil(tools.length / rows); // even rows: 16 is 8 + 8, 21 is 7 + 7 + 7
+  const gap = 12;
+  const width = Math.min(160, (FULL - 76 + gap) / columns - gap);
+  const height = 118;
   const card = new Card({
-    width: FULL, height: 72 + rows * pitch + 26, theme, build: 2,
+    width: FULL, height: 72 + rows * (height + gap) + 26, theme, build: 2,
     label: `Stack: ${tools.map((t) => t.name).join(', ')}.`,
   });
   card.heading('stack', `ls ~/stack | wc -l  ${tools.length}`);
   const fill = theme.squares[0];
   tools.forEach(({ name, icon: slug }, i) => {
-    const row = Math.floor(i / 8);
-    const inRow = Math.min(8, tools.length - row * 8);
-    const x = (FULL - (inRow * pitch - 12)) / 2 + (i % 8) * pitch;
-    const y = 72 + row * pitch;
+    const row = Math.floor(i / columns);
+    const inRow = Math.min(columns, tools.length - row * columns);
+    const x = (FULL - (inRow * (width + gap) - gap)) / 2 + (i % columns) * (width + gap);
+    const y = 72 + row * (height + gap);
+    const size = Math.min(16, (width - 10) / (name.length * CHAR));
     card.add(
-      `<g class="${card.enter('flip', (i / tools.length) * 2)}"><rect x="${x}" y="${y}" width="${tile}" height="${tile}" rx="14" fill="${fill}" stroke="${theme.border}" stroke-width="1.500"/>${icon(slug, x + 44, y + 28, 44, { background: fill, fallback: theme.text })}${card.text(x + tile / 2, y + 108, name, { size: 16, weight: 700, anchor: 'middle', max: tile - 8 })}</g>`,
+      `<g class="${card.enter('flip', (i / tools.length) * 2)}"><rect x="${x}" y="${y}" width="${width}" height="${height}" rx="14" fill="${fill}" stroke="${theme.border}" stroke-width="1.5"/>${icon(slug, x + width / 2 - 21, y + 22, 42, { background: fill, fallback: theme.text })}${card.text(x + width / 2, y + 95, name, { size, weight: 700, anchor: 'middle' })}</g>`,
     );
   });
   return card;

@@ -1,6 +1,6 @@
 {
   "username": "shajidul-sobuj",
-  "sections": ["header", "links"],
+  "sections": ["header", "stack", "links"],
   "name": "SOBUJ",
   "role": "CSE student and competitive programmer building practical software",
   "location": "Dhaka, Bangladesh",
@@ -19,22 +19,27 @@
     { "message": "init: joined GitHub", "date": "Aug 2023" }
   ],
   "stack": [
-    { "name": "C++", "icon": "cplusplus" },
     { "name": "C", "icon": "c" },
-    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
     { "name": "Java", "icon": "openjdk" },
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "TypeScript", "icon": "typescript" },
-    { "name": "React", "icon": "react" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Python", "icon": "python" },
     { "name": "Next.js", "icon": "nextdotjs" },
-    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
     { "name": "FastAPI", "icon": "fastapi" },
-    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Vite", "icon": "vite" },
     { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
     { "name": "Supabase", "icon": "supabase" },
-    { "name": "Docker", "icon": "docker" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Azure", "icon": "microsoftazure" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Render", "icon": "render" },
+    { "name": "Netlify", "icon": "netlify" },
     { "name": "Git", "icon": "git" },
-    { "name": "Linux", "icon": "linux" }
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Windows Terminal", "icon": "windowsterminal" },
+    { "name": "Canva", "icon": "canva" }
   ],
   "projects": [
     {
