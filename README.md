@@ -1,77 +1,19 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=shajidul%20islam%20sobuj&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Competitive%20Programmer&descSize=18&descAlignY=55&textBg=false"/>
-
+<!-- Written by profile/render.mjs. Edit profile/config.json instead. -->
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=shajidul-sobuj">
-    <img src="https://komarev.com/ghpvc/?username=shajidul-sobuj&label=Profile%20views&color=00FFFF&style=flat-square" alt="shajidul-sobuj's profile views" />
-  </a>
-</p>
-
-## 📌 About Me
-- A Competitive Programmer from Bangladesh.
-- currently learning DSA.
-- Ask me about DSA and Problem solving
-- Reach me shajidul.islam.sobuj@gmail.com
-
-
-## 🧠 My Focus Areas
-- CP
-- AI/ML
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/shajidul-sobuj">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=shajidul-sobuj&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="shajidul-sobuj's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=shajidul-sobuj&theme=dark&hide_border=true&cache_seconds=86400" alt="shajidul-sobuj's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=shajidul-sobuj&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="shajidul islam sobuj's GitHub Trophies" />
-</p>
-<div align="center">
-  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
-</div>
-
-
-## 🛠️ Languages & Tools
-
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
-
-</p>
-
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
-
-</p>
-
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
-
-</p>
-
-<p align="center">
-  <a href="https://github.com/shajidul-sobuj">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=shajidul-sobuj&langs_count=8&layout=compact&theme=dark&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
-![Top language](https://stats.pphat.top/languages?username=shajidul-sobuj)
-<br/>
-
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/shajidul-sobuj"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="shajidul islam sobuj's LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="mailto:shajidul.islam.sobuj@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="shajidul islam sobuj's Email"/></a>&nbsp;&nbsp;
-  <a href="https://shajidul-sobuj.netlify.app/"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
-</p>
-
-<p align="center">
-  <!-- <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" /> -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="SOBUJ. CSE student and competitive programmer building practical software. Dhaka, Bangladesh."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: building ExportOps, export document checks for garment exporters (now); practising DSA on Codeforces, CodeChef and AtCoder (ongoing); shipped a banking system with Spring Boot and React (Dec 2026); 2nd runner-up at the AI Innovation Hackathon (2026); 1st runner-up at the UTA programming contest, DIU (2026); init: joined GitHub (Aug 2023)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: C++, C, Python, Java, JavaScript, TypeScript, React, Next.js, Tailwind, FastAPI, Spring Boot, PostgreSQL, Supabase, Docker, Git, Linux."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. GitHub stats: Commits 420, PRs 36, Issues 14, Stars 8, Repos 20."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Languages: TypeScript 46%, C++ 24%, Python 18%, Java 12%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. 1,164 contributions in the last year. Current streak: 2 days. Longest streak in that time: 30 days (Jul 3 - Aug 1)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+<a href="https://github.com/shajidul-sobuj/ExportOps"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="ExportOps: Checks export documents against the letter of credit before the bank does. TypeScript."></picture></a>
+<a href="https://github.com/shajidul-sobuj/Banking-Management-System"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Banking-Management-System: Full-stack banking app with accounts, transactions and statement export. Java."></picture></a>
+<a href="https://github.com/shajidul-sobuj/cp-master-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="cp-master-bot: Telegram bot for ratings, daily problems, duels and solving streaks. Python."></picture></a>
+<a href="https://github.com/shajidul-sobuj/Extokened"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Extokened: Website for Extokened, a four-person hackathon team from Dhaka. TypeScript."></picture></a>
+<a href="https://shajidul-sobuj.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="Portfolio"></picture></a>
+<a href="https://github.com/shajidul-sobuj"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="GitHub"></picture></a>
+<a href="https://www.linkedin.com/in/shajidul-sobuj/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="LinkedIn"></picture></a>
+<a href="mailto:shajidul.islam.sobuj@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="Email"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture>
 </p>

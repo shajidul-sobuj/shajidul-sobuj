@@ -1,0 +1,93 @@
+{
+  "username": "shajidul-sobuj",
+  "name": "SOBUJ",
+  "role": "CSE student and competitive programmer building practical software",
+  "location": "Dhaka, Bangladesh",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.232, "y": 0.075, "size": 0.535 },
+    "backgroundTolerance": 26
+  },
+  "about": [
+    { "message": "building ExportOps, export document checks for garment exporters", "date": "now" },
+    { "message": "practising DSA on Codeforces, CodeChef and AtCoder", "date": "ongoing" },
+    { "message": "shipped a banking system with Spring Boot and React", "date": "Dec 2026" },
+    { "message": "2nd runner-up at the AI Innovation Hackathon", "date": "2026" },
+    { "message": "1st runner-up at the UTA programming contest, DIU", "date": "2026" },
+    { "message": "init: joined GitHub", "date": "Aug 2023" }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "C", "icon": "c" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "ExportOps",
+      "url": "https://github.com/shajidul-sobuj/ExportOps",
+      "description": "Checks export documents against the letter of credit before the bank does.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["nextjs", "ocr", "supabase"]
+    },
+    {
+      "name": "Banking-Management-System",
+      "url": "https://github.com/shajidul-sobuj/Banking-Management-System",
+      "description": "Full-stack banking app with accounts, transactions and statement export.",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "tags": ["spring-boot", "react", "oop"]
+    },
+    {
+      "name": "cp-master-bot",
+      "url": "https://github.com/shajidul-sobuj/cp-master-bot",
+      "description": "Telegram bot for ratings, daily problems, duels and solving streaks.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["telegram", "codeforces"]
+    },
+    {
+      "name": "Extokened",
+      "url": "https://github.com/shajidul-sobuj/Extokened",
+      "description": "Website for Extokened, a four-person hackathon team from Dhaka.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["nextjs", "tailwind", "motion"]
+    }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "globe", "url": "https://shajidul-sobuj.vercel.app" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/shajidul-sobuj" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/shajidul-sobuj/" },
+    { "name": "Email", "icon": "mail", "url": "mailto:shajidul.islam.sobuj@gmail.com" }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
