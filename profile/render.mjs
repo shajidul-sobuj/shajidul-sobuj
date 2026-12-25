@@ -1,6 +1,6 @@
 // Draws every card in light and dark into profile/cards/ and writes README.md.
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { GRID, portrait } from './portrait.mjs';
 import { CHAR, Card, escape, icon, mix, random, square, visible, wrap } from './svg.mjs';
 
@@ -425,17 +425,31 @@ function footer(theme) {
   return card;
 }
 
-const cards = {
-  header, about, stack, stats, languages, streak, projects: projectsHeading,
-  ...Object.fromEntries(config.projects.map((p, i) => [`project-${i + 1}`, project(p)])),
-  ...Object.fromEntries(config.links.map((l, i) => [`link-${i + 1}`, link(l)])),
-  footer,
+// Every section config.json can list, as [card name, draw function, width in the README, link].
+const available = {
+  header: [['header', header, '100%']],
+  about: [['about', about, '100%']],
+  stack: [['stack', stack, '100%']],
+  stats: [['stats', stats, '49%']],
+  languages: [['languages', languages, '49%']],
+  streak: [['streak', streak, '100%']],
+  projects: [
+    ['projects', projectsHeading, '100%'],
+    ...config.projects.map((p, i) => [`project-${i + 1}`, project(p), '49%', p.url]),
+  ],
+  links: config.links.map((l, i) => [`link-${i + 1}`, link(l), '23%', l.url]),
+  footer: [['footer', footer, '100%']],
 };
+const cards = config.sections.flatMap((section) => {
+  if (!available[section]) throw new Error(`config.json: unknown section "${section}". Use: ${Object.keys(available).join(', ')}.`);
+  return available[section];
+});
 
 const folder = new URL('cards/', import.meta.url);
+await rm(folder, { recursive: true, force: true }); // sections that were switched off leave no files behind
 await mkdir(folder, { recursive: true });
 const alt = {};
-for (const [name, draw] of Object.entries(cards)) {
+for (const [name, draw] of cards) {
   for (const mode of ['light', 'dark']) {
     const colors = config.theme[mode];
     const dark = mode === 'dark';
@@ -453,15 +467,8 @@ await writeFile(
   new URL('../README.md', import.meta.url),
   `<!-- Written by profile/render.mjs. Edit profile/config.json instead. -->
 <p align="center">
-${[
-  ...['header', 'about', 'stack'].map((name) => picture(name, '100%')),
-  ...['stats', 'languages'].map((name) => picture(name, '49%')),
-  ...['streak', 'projects'].map((name) => picture(name, '100%')),
-  ...config.projects.map((p, i) => picture(`project-${i + 1}`, '49%', p.url)),
-  ...config.links.map((l, i) => picture(`link-${i + 1}`, '23%', l.url)),
-  picture('footer', '100%'),
-].join('\n')}
+${cards.map(([name, , width, url]) => picture(name, width, url)).join('\n')}
 </p>
 `,
 );
-console.log(`Drew ${Object.keys(cards).length} cards in light and dark${data.sample ? ' with sample data' : ''}.`);
+console.log(`Drew ${cards.length} cards in light and dark${data.sample ? ' with sample data' : ''}.`);

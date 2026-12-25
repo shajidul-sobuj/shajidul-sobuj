@@ -1,5 +1,6 @@
 {
   "username": "shajidul-sobuj",
+  "sections": ["header", "links"],
   "name": "SOBUJ",
   "role": "CSE student and competitive programmer building practical software",
   "location": "Dhaka, Bangladesh",
