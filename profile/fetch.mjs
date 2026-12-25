@@ -61,7 +61,7 @@ for (let after = null, more = true; more; ) {
         repositories(first: 100, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC) {
           pageInfo { hasNextPage endCursor }
           nodes {
-            isFork stargazerCount
+            name isFork stargazerCount
             languages(first: 30) { edges { size node { name color } } }
           }
         }
@@ -74,8 +74,10 @@ for (let after = null, more = true; more; ) {
   after = repositories.pageInfo.endCursor;
 }
 
+// Leave out forks and the profile repo itself, so the card scripts don't count as project code.
+const projects = repos.filter((r) => !r.isFork && r.name.toLowerCase() !== username.toLowerCase());
 const languages = new Map();
-for (const { node, size } of repos.filter((r) => !r.isFork).flatMap((r) => r.languages.edges)) {
+for (const { node, size } of projects.flatMap((r) => r.languages.edges)) {
   const entry = languages.get(node.name) ?? { name: node.name, color: node.color, size: 0 };
   entry.size += size;
   languages.set(node.name, entry);
